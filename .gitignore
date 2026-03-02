@@ -1,0 +1,19 @@
+# Unreal Engine plugin build artifacts
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# IDE
+.vs/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.sln
+
+# Build logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
